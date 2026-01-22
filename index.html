@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card Challenge</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 250px;
+            padding: 20px;
+            
+            /* Flexbox settings */
+            display: flex;
+            flex-direction: column;
+            
+            /* Key Fix: Centers flex items horizontally */
+            align-items: center; 
+            
+            /* Centers text content inside items */
+            text-align: center;
+            
+            gap: 15px;
+        }
+
+        .product-image {
+            max-width: 100%;
+            border-radius: 10px 10px 0 0;
+            object-fit: cover;
+            height: auto;
+        }
+
+        .product-name {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #333;
+            margin: 0;
+        }
+
+        .product-price {
+            font-size: 1rem;
+            color: #666;
+            margin: 0;
+        }
+
+        .add-to-cart {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 20px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .add-to-cart:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="product-card">
+        <img src="https://image2url.com/r2/default/images/1769058804149-d7eee4fb-bee2-4e7e-8bf7-70ec1cb1f30d.png" alt="Product Image" class="product-image">
+        
+        <h3 class="product-name">Product Name</h3>
+        <p class="product-price">Price: $19.99</p>
+        
+        <button class="add-to-cart">ADD TO CART</button>
+    </div>
+
+</body>
+</html>
